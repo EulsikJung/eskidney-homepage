@@ -968,6 +968,30 @@
   <div style="width:100%; max-height:92vh; overflow-y:auto;">
     <div style="display:flex; gap:18px; flex-wrap:wrap; justify-content:center; align-items:stretch;">
 
+      <!-- 12/25 성탄절 휴진 카드 (~12/25 표시) -->
+      <div class="pp-card" id="ppCardXmas" style="flex:0 1 330px; max-width:330px; display:flex; flex-direction:column; background:#fff; border-radius:16px; overflow:hidden; box-shadow:0 20px 60px rgba(0,0,0,.4);">
+        <div style="padding:11px 18px; background:var(--primary); color:#fff; display:flex; align-items:center; gap:9px; font-size:.9rem; font-weight:700;"><i class="fa-solid fa-calendar-days"></i> 성탄절 휴진 안내</div>
+        <div style="background:linear-gradient(180deg,#f0f7ff 0%,#fff 100%); padding:20px 18px 14px; text-align:center;">
+          <div style="display:inline-block; background:#fff; border:1.5px solid #fecaca; border-radius:10px; padding:8px 20px; line-height:1.15;">
+            <div style="font-size:.74rem; font-weight:700; color:#94a3b8;">12월</div>
+            <div style="font-size:1.9rem; font-weight:800; color:#dc2626;">25</div>
+            <div style="font-size:.76rem; font-weight:700; color:#475569;">금</div>
+          </div>
+          <div style="margin-top:12px; font-size:.95rem; font-weight:800; color:#0f172a;">성탄절</div>
+          <div style="margin-top:8px; display:flex; gap:5px; justify-content:center; flex-wrap:wrap;">
+            <span style="font-size:.74rem; font-weight:700; color:#b91c1c; background:#fee2e2; border-radius:999px; padding:3px 9px;">외래 휴무</span>
+            <span style="font-size:.74rem; font-weight:700; color:#047857; background:#d1fae5; border-radius:999px; padding:3px 9px;">인공신장실 정상</span>
+          </div>
+        </div>
+        <div style="flex:1 1 auto; padding:12px 18px;">
+          <p style="font-size:.85rem; color:var(--gray-700); line-height:1.65; margin:0;">12월 25일(금)은 외래진료가 쉽니다. 인공신장실은 정상 운영합니다 · 문의 <strong style="white-space:nowrap;">032-426-2301</strong></p>
+        </div>
+        <div style="display:flex; border-top:1px solid #eef2f7;">
+          <button class="pp-today" data-key="pp_xmas2026_v1" data-card="ppCardXmas" style="flex:1; padding:11px; background:#f8fafc; color:#64748b; font-size:.84rem; font-weight:600; cursor:pointer; border:none; border-right:1px solid #eef2f7;">오늘 하루 그만 보기</button>
+          <button class="pp-close" data-card="ppCardXmas" style="flex:1; padding:11px; background:#fff; color:var(--primary); font-size:.84rem; font-weight:700; cursor:pointer; border:none;">닫기</button>
+        </div>
+      </div>
+
       <!-- 정을식 원장 학회 휴진 카드 (~11/10 표시) -->
       <div class="pp-card" id="ppCardLeave" style="flex:0 1 330px; max-width:330px; display:flex; flex-direction:column; background:#fff; border-radius:16px; overflow:hidden; box-shadow:0 20px 60px rgba(0,0,0,.4);">
         <div style="padding:11px 18px; background:var(--primary); color:#fff; display:flex; align-items:center; gap:9px; font-size:.9rem; font-weight:700;"><i class="fa-solid fa-user-doctor"></i> 정을식 원장 휴진 안내</div>
@@ -1159,6 +1183,7 @@
   var octActive = now >= new Date(2026, 8, 27, 0, 0, 0) && now < new Date(2026, 9, 10, 0, 0, 0);
   var leaveActive = now < new Date(2026, 10, 11, 0, 0, 0);
   var cards = {
+    ppCardXmas: (now < new Date(2026, 11, 26, 0, 0, 0) && !seen('pp_xmas2026_v1')),
     ppCardLeave: (leaveActive && !seen('pp_leave1106_v1')),
     ppCardAsthma: (now < new Date(2026, 11, 1, 0, 0, 0) && !seen('pp_asthma_v1')),
     ppCardBmd: (now < new Date(2026, 11, 1, 0, 0, 0) && !seen('pp_bmd_v1')),
