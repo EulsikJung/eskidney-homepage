@@ -60,6 +60,7 @@
               <li><a href="${pagesBase}outpatient.html#thyroid"><i class="fa-solid fa-disease"></i> 갑상선·내분비</a></li>
               <li><a href="${pagesBase}outpatient.html#digest"><i class="fa-solid fa-magnifying-glass"></i> 소화기·내시경</a></li>
               <li><a href="${pagesBase}outpatient.html#acute"><i class="fa-solid fa-stethoscope"></i> 일반진료</a></li>
+              <li><a href="${pagesBase}outpatient.html#telemed"><i class="fa-solid fa-phone"></i> 비대면진료</a></li>
             </ul>
           </li>
           <li><a href="${pagesBase}checkup.html">건강검진 <i class="fa-solid fa-chevron-down"></i></a>
@@ -119,6 +120,7 @@
         <li><a href="${pagesBase}outpatient.html">평생 주치의</a></li>
         <li><a href="${pagesBase}outpatient.html#kidney">신장내과</a></li>
         <li><a href="${pagesBase}outpatient.html#internal">내분비·심혈관·소화기</a></li>
+        <li><a href="${pagesBase}outpatient.html#telemed">비대면진료</a></li>
       </ul>
     </li>
     <li><a href="#">건강검진 <i class="fa-solid fa-chevron-down"></i></a>

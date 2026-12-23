@@ -96,6 +96,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
   hamburger?.addEventListener('click', () => mobileNav?.classList.add('open'));
   mobileClose?.addEventListener('click', () => mobileNav?.classList.remove('open'));
+  // 같은 페이지 안의 항목을 눌러도 메뉴가 닫히게
+  mobileNav?.querySelectorAll('.mobile-sub a, .mobile-submenu a').forEach(l => l.addEventListener('click', () => mobileNav.classList.remove('open')));
 
   // 모바일 서브메뉴 토글 (mobile-menu 또는 mobile-nav-menu 모두 지원)
   document.querySelectorAll('.mobile-menu > li > a, .mobile-nav-menu > li > a').forEach(link => {
