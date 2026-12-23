@@ -346,6 +346,20 @@
 </div>
 
 
+<!-- ══════════════════ 비대면진료 안내 띠 ══════════════════ -->
+<style>
+.tm-bar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:var(--primary-light);border:1px solid #c9dbf8;border-radius:var(--radius);padding:18px 22px;color:var(--gray-900)}
+.tm-bar i.fa-phone{color:var(--primary);font-size:1.2rem}
+.tm-bar strong{color:var(--primary)}
+.tm-bar .t{flex:1 1 280px;line-height:1.6}
+.tm-bar a{color:var(--primary);font-weight:700;white-space:nowrap}
+</style>
+<div style="padding:32px 0 0;"><div class="container">
+<div class="tm-bar"><i class="fa-solid fa-phone"></i>
+<div class="t"><strong>비대면진료 안내</strong><br>저희 의원에서 진료받던 분과 인천에 사시는 분은 의사 판단에 따라 전화나 화상으로 진료받으실 수 있습니다.</div>
+<a href="pages/outpatient.html#telemed">대상과 이용 방법 보기</a></div>
+</div></div>
+
 <!-- ══════════════════ 병원 소개 ══════════════════ -->
 <section id="intro" class="section">
   <div class="container">
@@ -968,6 +982,25 @@
   <div style="width:100%; max-height:92vh; overflow-y:auto;">
     <div style="display:flex; gap:18px; flex-wrap:wrap; justify-content:center; align-items:stretch;">
 
+      <!-- 비대면진료 시작 안내 카드 (~2027-01-31 표시) -->
+      <div class="pp-card" id="ppCardTele" style="flex:0 1 330px; max-width:330px; display:flex; flex-direction:column; background:#fff; border-radius:16px; overflow:hidden; box-shadow:0 20px 60px rgba(0,0,0,.4);">
+        <div style="padding:11px 18px; background:var(--primary); color:#fff; display:flex; align-items:center; gap:9px; font-size:.9rem; font-weight:700;"><i class="fa-solid fa-phone"></i> 비대면진료 안내</div>
+        <div style="flex:1 1 auto; padding:22px 20px; color:var(--gray-700); font-size:.95rem; line-height:1.7;">
+          <p style="font-family:'Noto Serif KR',serif; font-size:1.35rem; font-weight:700; line-height:1.45; color:var(--gray-900); margin:0 0 14px;">비대면진료를<br>12월 24일부터 시작합니다</p>
+          <p style="margin:0 0 8px;">의사 판단에 따라 전화나 화상으로 진료받으실 수 있습니다.</p>
+          <p style="margin:0 0 6px;"><strong>재진</strong>: 6개월 안에 같은 증상으로 저희 의원에서 대면진료를 받으신 분</p>
+          <p style="margin:0 0 14px;"><strong>초진</strong>: 인천에 사시는 분 (약은 7일분까지)</p>
+          <p style="margin:0 0 14px;">신청: 병원 카카오톡 채널 또는<br>원무과 <strong>032-426-2301</strong> (내선 1번)</p>
+          <p style="margin:0 0 14px;">접수 시간<br>월·수·금 08:30~20:00<br>화·목 08:30~19:00<br><span style="font-size:.86rem;color:var(--gray-500);">점심시간 13:00~14:00 제외<br>토·일요일과 공휴일은 접수하지 않습니다</span></p>
+          <p style="margin:0; font-size:.86rem; color:var(--gray-500);">일부 약은 비대면으로 처방할 수 없고, 상태에 따라 내원을 권해 드릴 수 있습니다. 약은 약국에서 받으시는 것이 원칙입니다.</p>
+        </div>
+        <a href="pages/outpatient.html#telemed" style="margin:0 20px 20px; padding:12px; text-align:center; background:var(--primary-light); color:var(--primary); font-weight:700; font-size:.92rem; border-radius:10px;">대상과 이용 방법 보기</a>
+        <div style="display:flex; border-top:1px solid #eef2f7;">
+          <button class="pp-today" data-key="pp_tele_v1" data-card="ppCardTele" style="flex:1; padding:11px; background:#f8fafc; color:#64748b; font-size:.84rem; font-weight:600; cursor:pointer; border:none; border-right:1px solid #eef2f7;">오늘 하루 그만 보기</button>
+          <button class="pp-close" data-card="ppCardTele" style="flex:1; padding:11px; background:#fff; color:var(--primary); font-size:.84rem; font-weight:700; cursor:pointer; border:none;">닫기</button>
+        </div>
+      </div>
+
       <!-- 12/25 성탄절 휴진 카드 (~12/25 표시) -->
       <div class="pp-card" id="ppCardXmas" style="flex:0 1 330px; max-width:330px; display:flex; flex-direction:column; background:#fff; border-radius:16px; overflow:hidden; box-shadow:0 20px 60px rgba(0,0,0,.4);">
         <div style="padding:11px 18px; background:var(--primary); color:#fff; display:flex; align-items:center; gap:9px; font-size:.9rem; font-weight:700;"><i class="fa-solid fa-calendar-days"></i> 성탄절 휴진 안내</div>
@@ -988,19 +1021,6 @@
         </div>
       </div>
 
-      <!-- R20 카드 -->
-      <div class="pp-card" id="ppCardR20" style="flex:0 1 330px; max-width:330px; display:flex; flex-direction:column; background:#fff; border-radius:16px; overflow:hidden; box-shadow:0 20px 60px rgba(0,0,0,.4);">
-        <div style="padding:11px 18px; background:var(--primary); color:#fff; display:flex; align-items:center; gap:9px; font-size:.9rem; font-weight:700;"><i class="fa-solid fa-wave-square"></i> R20 초음파 새로 도입 <span style="font-weight:800; color:#bff0d4;">NEW</span></div>
-        <div style="background:#000;"><img src="pictures/r20_popup.jpg?v=3" alt="삼성메디슨 R20 초음파 장비" style="width:100%; display:block;"></div>
-        <div style="flex:1 1 auto; padding:12px 18px;">
-          <p style="font-size:.85rem; color:var(--gray-700); line-height:1.65; margin:0;">2025년 출시 삼성메디슨 R20 새로 도입 · 복부·갑상선·경동맥 <strong>정밀 초음파 검사</strong></p>
-        </div>
-        <div style="display:flex; border-top:1px solid #eef2f7;">
-          <button class="pp-today" data-key="pp_r20_v2" data-card="ppCardR20" style="flex:1; padding:11px; background:#f8fafc; color:#64748b; font-size:.84rem; font-weight:600; cursor:pointer; border:none; border-right:1px solid #eef2f7;">오늘 하루 그만 보기</button>
-          <button class="pp-close" data-card="ppCardR20" style="flex:1; padding:11px; background:#fff; color:var(--primary); font-size:.84rem; font-weight:700; cursor:pointer; border:none;">닫기</button>
-        </div>
-      </div>
-
     </div>
   </div>
 </div>
@@ -1014,9 +1034,9 @@
   function mark(k){ try { localStorage.setItem(k, todayKey); } catch(e){} }
   var now = new Date();
   var cards = {
+    ppCardTele: (now < new Date(2027, 1, 1, 0, 0, 0) && !seen('pp_tele_v1')),
     ppCardXmas: (now < new Date(2026, 11, 26, 0, 0, 0) && !seen('pp_xmas2026_v1')),
-    ppCardNewYear: (now < new Date(2027, 0, 2, 0, 0, 0) && !seen('pp_newyear2027_v1')),
-    ppCardR20: (now < new Date(2027, 0, 1, 0, 0, 0) && !seen('pp_r20_v2'))
+    ppCardNewYear: (now < new Date(2027, 0, 2, 0, 0, 0) && !seen('pp_newyear2027_v1'))
   };
   var anyShown = false;
   Object.keys(cards).forEach(function(id){
