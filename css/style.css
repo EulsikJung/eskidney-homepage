@@ -779,6 +779,9 @@ html.js .fade-up:not(.visible){opacity:0;transform:translateY(36px)}
   .mobile-bottom-bar{display:grid}
   body{padding-bottom:60px}
   .floats{bottom:80px}
+  .hours-tbl{grid-template-columns:1fr}
+  /* 하단 고정 바가 있는 페이지는 겹치는 둥근 버튼(카카오·예약·전화) 숨김 — 맨 위로만 남김 */
+  body:has(.mobile-bottom-bar) .floats .float-btn:not(.top){display:none}
 }
 
 @media(max-width:480px){

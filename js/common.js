@@ -119,7 +119,9 @@
       <ul class="mobile-sub">
         <li><a href="${pagesBase}outpatient.html">평생 주치의</a></li>
         <li><a href="${pagesBase}outpatient.html#kidney">신장내과</a></li>
-        <li><a href="${pagesBase}outpatient.html#internal">내분비·심혈관·소화기</a></li>
+        <li><a href="${pagesBase}outpatient.html#chronic">만성질환</a></li>
+        <li><a href="${pagesBase}outpatient.html#thyroid">갑상선·내분비</a></li>
+        <li><a href="${pagesBase}outpatient.html#digest">소화기·내시경</a></li>
         <li><a href="${pagesBase}outpatient.html#telemed">비대면진료</a></li>
       </ul>
     </li>
@@ -166,7 +168,7 @@
         <a href="${pagesBase}privacy.html"><strong>개인정보처리방침</strong></a>
       </div>
     </div>
-    <div class="footer-copy">© 2025 정을식내과의원. All rights reserved.</div>
+    <div class="footer-copy">© 2026 정을식내과의원. All rights reserved.</div>
   </div>
 </footer>
 
